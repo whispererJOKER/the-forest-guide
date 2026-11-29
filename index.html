@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>森林 The Forest · 全配方与材料图鉴</title>
+<meta name="description" content="《森林 The Forest》生存手册：35 种材料获取位置、46 条合成配方、建筑与陷阱消耗、刷材料路线与战斗要点。">
+<meta property="og:title" content="森林 The Forest · 全配方与材料图鉴">
+<meta property="og:description" content="一页看完：全部合成配方、材料获取位置、建筑消耗与开荒路线。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b100c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%230b100c'/%3E%3Cpath d='M24 6 L36 28 H28 L40 42 H8 L20 28 H12 Z' fill='%23e0a83c'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b100c;--panel:#141c15;--panel2:#1a241b;--line:#2a372b;--line2:#22301f;--ink:#e9e4d5;--dim:#c3cbb8;--muted:#8d9c87;--amber:#e0a83c;--amber2:#f6d68d;--moss:#7fa85f;--r:6px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:radial-gradient(900px 420px at 50% -120px,#1b2b1d 0%,rgba(11,16,12,0) 70%),repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),var(--bg);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;font-size:1rem;line-height:1.66}
+h1,h2,h3,h4{font-family:"Songti SC","STSong","SimSun",Georgia,serif;font-weight:600;letter-spacing:.02em}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 70px}
+[hidden]{display:none!important}
+.ico{width:24px;height:24px;flex:none;display:inline-block;vertical-align:middle}
+.hero{padding:26px 0 6px}
+.eyebrow{font-family:ui-monospace,Consolas,monospace;font-size:.66rem;letter-spacing:.3em;color:var(--amber);display:flex;align-items:center;gap:10px}
+.eyebrow:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(224,168,60,.5),transparent)}
+h1{font-size:2.5rem;line-height:1.1;margin:.35em 0 .25em}
+h1 span{color:var(--amber2)}
+.lede{color:var(--dim);font-size:.92rem;margin:0;max-width:40em}
+.heroArt{display:block;width:100%;height:auto;margin:16px 0 12px;border:1px solid var(--line);border-radius:var(--r);background:#0a1611}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.tag{font-size:.7rem;letter-spacing:.06em;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:3px 9px;border-radius:99px}
+.tag b{color:var(--amber);font-weight:600}
+.toc{position:sticky;top:0;z-index:30;display:flex;gap:2px;overflow-x:auto;padding:9px 0;margin-bottom:6px;border-bottom:1px solid var(--line);background:rgba(11,16,12,.92);backdrop-filter:blur(8px);scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-size:.74rem;letter-spacing:.05em;color:var(--muted);text-decoration:none;padding:4px 9px;border-radius:99px;border:1px solid transparent}
+.toc a:hover{color:var(--amber2);border-color:var(--line)}
+section{scroll-margin-top:64px}
+h2{font-size:1.6rem;margin:2.6rem 0 .5rem;display:flex;gap:10px;align-items:center}
+h2 .n{font-family:ui-monospace,monospace;font-size:.68rem;color:var(--amber);border:1px solid rgba(224,168,60,.45);padding:2px 7px;border-radius:3px;letter-spacing:.1em}
+h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.lede2{color:var(--muted);font-size:.85rem;margin:0 0 16px;max-width:46em}
+h3{font-size:1.02rem;margin:1.7rem 0 .5rem;display:flex;align-items:center;gap:8px;color:var(--ink)}
+h3 .ico{width:24px;height:24px}
+h3:before{content:"";width:3px;height:1.05em;background:var(--amber);border-radius:2px;display:inline-block}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.card{background:linear-gradient(180deg,var(--panel),#111811);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 12px}
+.card h4{margin:0 0 6px;font-size:.98rem;color:var(--amber2)}
+.card ol,.card ul{margin:0;padding-left:1.15em;font-size:.82rem;color:var(--dim)}
+.card li{margin:.3em 0}
+.card li b{color:var(--ink);font-weight:600}
+.callout{border-left:3px solid var(--amber);background:linear-gradient(90deg,rgba(224,168,60,.09),rgba(224,168,60,0));padding:10px 14px;border-radius:0 5px 5px 0;font-size:.82rem;color:var(--dim);margin:14px 0}
+.callout b{color:var(--amber2)}
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.mat{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:11px 12px 10px;display:grid;grid-template-columns:54px 1fr;gap:3px 10px;align-items:start}
+.mat>svg.ico{grid-row:span 3;width:54px;height:54px;padding:5px;background:radial-gradient(circle at 40% 30%,#26331f,#131b13);border:1px solid var(--line);border-radius:5px}
+.mat h4{margin:0;font-size:.95rem;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.mat h4 em{font-style:normal;font-size:.66rem;color:var(--muted);letter-spacing:.03em;font-family:ui-monospace,monospace}
+.mat .cap{margin-left:auto;font-family:ui-monospace,monospace;font-size:.6rem;color:var(--amber);white-space:nowrap;opacity:.9}
+.mat .where{margin:1px 0 0;font-size:.79rem;color:#c6cebb;line-height:1.45}
+.mat .use{margin:1px 0 0;font-size:.73rem;color:var(--muted);line-height:1.4}
+.search{display:flex;align-items:center;gap:10px;margin:8px 0 14px}
+.search input{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:99px;color:var(--ink);padding:8px 14px;font-size:.85rem;outline:none;font-family:inherit}
+.search input:focus{border-color:rgba(224,168,60,.6)}
+.search span{font-size:.68rem;color:var(--muted);white-space:nowrap}
+.rec{display:grid;grid-template-columns:200px 18px 1fr;gap:6px;align-items:center;padding:9px 10px;border-bottom:1px solid var(--line2);border-radius:4px}
+.rec:hover{background:rgba(127,168,95,.05)}
+.out{display:flex;gap:9px;align-items:center;font-size:.9rem;font-weight:600;line-height:1.25}
+.out small{display:block;font-weight:400;font-size:.64rem;color:var(--muted);letter-spacing:.04em;font-family:ui-monospace,monospace}
+.eq{color:var(--amber);font-family:ui-monospace,monospace;text-align:center}
+.ings{display:flex;flex-wrap:wrap;gap:5px}
+.ing{display:inline-flex;align-items:center;gap:4px;padding:2px 9px 2px 3px;border:1px solid var(--line);border-radius:99px;background:var(--panel2);font-size:.75rem;color:var(--dim);white-space:nowrap}
+.ing .ico{width:20px;height:20px}
+.rnote{grid-column:1/-1;margin:0;font-size:.72rem;color:var(--muted);padding-left:2px}
+.bgroup{border:1px solid var(--line);border-radius:var(--r);padding:2px 13px 6px;margin:10px 0;background:var(--panel)}
+.bgroup h3{font-size:.86rem;margin:.7em 0 .4em;color:var(--amber2);font-family:"Microsoft YaHei",sans-serif}
+.bgroup h3:before{display:none}
+.brow{display:flex;align-items:baseline;gap:9px;padding:5px 0;border-top:1px dashed var(--line2);font-size:.79rem}
+.brow b{flex:none;min-width:7.2em;font-weight:600;color:var(--ink)}
+.brow span{color:var(--muted)}
+.brow .ico{width:19px;height:19px;align-self:center;flex:none}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.route{background:linear-gradient(180deg,var(--panel),#101811);border:1px solid var(--line);border-radius:var(--r);padding:13px 14px}
+.route .num{font-family:ui-monospace,monospace;font-size:.64rem;letter-spacing:.18em;color:var(--amber)}
+.route h4{margin:.15em 0 .45em;font-size:1rem}
+.route ol{margin:0;padding-left:1.1em;font-size:.8rem;color:var(--dim)}
+.route li{margin:.25em 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.79rem;min-width:430px}
+th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line2);vertical-align:top}
+th{font-size:.66rem;letter-spacing:.12em;color:var(--muted);font-weight:600;background:rgba(255,255,255,.02)}
+tr:last-child td{border-bottom:0}
+td b{color:var(--amber2);font-weight:600;white-space:nowrap}
+.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.72rem;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.foot a{color:var(--amber);text-decoration:none}
+@media(max-width:640px){
+ .rec{grid-template-columns:1fr}
+ .eq{display:none}
+ .rec .ings{margin-top:-2px}
+ .mat{grid-template-columns:46px 1fr}
+ .mat>svg.ico{width:46px;height:46px}
+ h1{font-size:2rem}
+}
+@media print{
+ .toc,.search{display:none}
+ body{background:#fff;color:#1a1a1a}
+ .card,.mat,.route,.bgroup,.tw{border-color:#ccc;background:#fff}
+ .lede,.lede2,.where,.use,.rnote,.brow span,td,.card li,.route li{color:#333}
+ .rec{break-inside:avoid}
+ h2,h3,h4{color:#111}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="i-stick" viewBox="0 0 48 48"><path d="M13 39 L33 10" stroke="#b08048" stroke-width="5" stroke-linecap="round"/><path d="M20 30 L29 33" stroke="#8a5f33" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="21" r="1.6" fill="#7a5228"/></symbol>
+<symbol id="i-log" viewBox="0 0 48 48"><rect x="7" y="16" width="30" height="16" rx="3" fill="#8a5a33"/><rect x="7" y="16" width="30" height="5" rx="2" fill="#a06c3f"/><ellipse cx="38" cy="24" rx="4.5" ry="8" fill="#d8ac74"/><ellipse cx="38" cy="24" rx="2.4" ry="4.6" fill="none" stroke="#a97a45" stroke-width="1.2"/><path d="M12 23 h18 M12 29 h14" stroke="#6f4526" stroke-width="1.2" opacity=".55"/></symbol>
+<symbol id="i-rock" viewBox="0 0 48 48"><path d="M10 30 L16 15 L28 12 L38 20 L36 32 L22 36 Z" fill="#8b918c"/><path d="M16 15 L22 24 L36 22" fill="none" stroke="#6d746f" stroke-width="1.4"/><path d="M22 24 L18 35" stroke="#6d746f" stroke-width="1.2"/><path d="M14 18 L20 16" stroke="#b9c0ba" stroke-width="2" stroke-linecap="round" opacity=".7"/></symbol>
+<symbol id="i-srock" viewBox="0 0 48 48"><ellipse cx="17" cy="29" rx="8" ry="5.6" fill="#8b918c"/><ellipse cx="30" cy="25" rx="6.4" ry="4.8" fill="#a0a6a1"/><ellipse cx="27" cy="34" rx="4.4" ry="3.2" fill="#757c77"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 48 48"><path d="M38 10 C26 12 12 20 11 34 C24 36 36 26 38 10 Z" fill="#6f9a4f"/><path d="M12 33 C20 26 28 19 36 13" stroke="#486b32" stroke-width="1.6" fill="none"/><path d="M20 28 L19 22 M26 23 L27 17 M30 18 L33 18" stroke="#486b32" stroke-width="1.2"/></symbol>
+<symbol id="i-sap" viewBox="0 0 48 48"><path d="M24 8 C31 18 34 23 34 28 A10 10 0 0 1 14 28 C14 23 17 18 24 8 Z" fill="#d99a2b"/><path d="M19 27 A5 5 0 0 0 24 32" stroke="#f5cf7a" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="i-cloth" viewBox="0 0 48 48"><g transform="rotate(-8 24 24)"><rect x="10" y="14" width="28" height="20" rx="2" fill="#d8cbb0"/><path d="M10 24 h28" stroke="#b6a888" stroke-width="1.4"/><path d="M20 14 v20 M30 14 v20" stroke="#c3b596" stroke-width="1.1"/><path d="M10 34 q6 3 14 0 q8 -3 14 0" fill="#c9b997" opacity=".5"/></g></symbol>
+<symbol id="i-rope" viewBox="0 0 48 48"><ellipse cx="24" cy="28" rx="14" ry="9" fill="none" stroke="#c2a06a" stroke-width="4"/><ellipse cx="24" cy="24" rx="11" ry="7" fill="none" stroke="#d9b982" stroke-width="3.2"/><path d="M14 20 q10 -6 20 0" stroke="#8f6f42" stroke-width="1.2" fill="none"/><path d="M10 28 q14 6 28 0" stroke="#8f6f42" stroke-width="1.2" fill="none"/><circle cx="38" cy="32" r="2" fill="#e0c18e"/></symbol>
+<symbol id="i-feather" viewBox="0 0 48 48"><path d="M34 12 C24 14 18 22 16 34 C26 34 34 26 34 12 Z" fill="#d9e3e8"/><path d="M16 34 C22 26 28 19 34 12" stroke="#8fa3ad" stroke-width="1.4" fill="none"/><path d="M22 26 L20 22 M26 22 L25 18 M29 18 L31 16" stroke="#a7b8c1" stroke-width="1.1"/></symbol>
+<symbol id="i-booze" viewBox="0 0 48 48"><rect x="20" y="6" width="8" height="8" fill="#5b4a2f"/><path d="M20 14 h8 v6 l4 6 v13 a3 3 0 0 1 -3 3 h-10 a3 3 0 0 1 -3 -3 V26 l4 -6 Z" fill="#8a5a2b"/><rect x="16" y="27" width="16" height="9" fill="#e6dcc3"/><path d="M19 31 h10" stroke="#a33" stroke-width="1.6"/><path d="M18 22 l5 2" stroke="#c99a5c" stroke-width="1.4"/></symbol>
+<symbol id="i-coin" viewBox="0 0 48 48"><circle cx="18" cy="30" r="8" fill="#c99a2e"/><circle cx="18" cy="30" r="5.5" fill="none" stroke="#f0cf78" stroke-width="1.4"/><circle cx="28" cy="23" r="8" fill="#d9ab3a"/><circle cx="28" cy="23" r="5.5" fill="none" stroke="#f7dd94" stroke-width="1.4"/><circle cx="31" cy="34" r="6" fill="#b98c28"/></symbol>
+<symbol id="i-watch" viewBox="0 0 48 48"><rect x="21" y="5" width="6" height="11" rx="2" fill="#4a4a4a"/><rect x="21" y="32" width="6" height="11" rx="2" fill="#4a4a4a"/><circle cx="24" cy="24" r="11" fill="#c9c4b4"/><circle cx="24" cy="24" r="8.5" fill="#1e2a2e"/><path d="M24 18 v6 h5" stroke="#8fd0c4" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="24" cy="24" r="1.4" fill="#8fd0c4"/></symbol>
+<symbol id="i-board" viewBox="0 0 48 48"><rect x="8" y="12" width="32" height="24" rx="2" fill="#2f6b4f"/><path d="M12 18 h8 v6 h6 M28 17 v8 h8 M14 30 h6 v-4" stroke="#d9c07a" stroke-width="1.6" fill="none"/><rect x="24" y="26" width="7" height="6" fill="#1c2b23"/><circle cx="34" cy="30" r="1.4" fill="#d9c07a"/><circle cx="13" cy="16" r="1.2" fill="#d9c07a"/></symbol>
+<symbol id="i-tape" viewBox="0 0 48 48"><circle cx="24" cy="25" r="14" fill="#26282a"/><circle cx="24" cy="25" r="7" fill="#0f1416"/><circle cx="24" cy="25" r="14" fill="none" stroke="#3d4144" stroke-width="1.2"/><path d="M38 22 l6 -4 v8 l-6 -3 Z" fill="#33383b"/><path d="M24 11 a14 14 0 0 1 12 8" stroke="#5a6064" stroke-width="1.4" fill="none"/></symbol>
+<symbol id="i-cash" viewBox="0 0 48 48"><rect x="8" y="16" width="32" height="16" rx="2" fill="#5f8a55"/><rect x="8" y="16" width="32" height="16" rx="2" fill="none" stroke="#3f6339"/><circle cx="24" cy="24" r="5" fill="#7fa36f"/><path d="M11 20 v8 M37 20 v8" stroke="#8fb583" stroke-width="1.4"/></symbol>
+<symbol id="i-battery" viewBox="0 0 48 48"><rect x="14" y="10" width="20" height="30" rx="3" fill="#4a5154"/><rect x="14" y="10" width="20" height="8" rx="2" fill="#c9a35e"/><rect x="20" y="6" width="8" height="5" rx="1" fill="#8b918c"/><path d="M24 20 v10 M19 25 h10" stroke="#e7e4d6" stroke-width="2"/></symbol>
+<symbol id="i-shell" viewBox="0 0 48 48"><path d="M24 8 L38 15 L40 29 L30 39 L18 39 L8 29 L10 15 Z" fill="#7f9a5c"/><path d="M24 8 L24 39 M10 15 L30 39 M38 15 L18 39 M8 29 L40 29" stroke="#5c7241" stroke-width="1.2"/><path d="M24 8 L10 15 M24 8 L38 15" stroke="#a6bd80" stroke-width="2"/></symbol>
+<symbol id="i-bone" viewBox="0 0 48 48"><g transform="rotate(-35 24 24)"><rect x="14" y="21" width="20" height="6" rx="3" fill="#e2dcc8"/><circle cx="14" cy="19" r="4" fill="#efeada"/><circle cx="14" cy="29" r="4" fill="#efeada"/><circle cx="34" cy="19" r="4" fill="#efeada"/><circle cx="34" cy="29" r="4" fill="#efeada"/></g></symbol>
+<symbol id="i-skull" viewBox="0 0 48 48"><path d="M24 9 a13 13 0 0 1 13 13 v4 a4 4 0 0 1 -4 4 h-1 v5 h-16 v-5 h-1 a4 4 0 0 1 -4 -4 v-4 a13 13 0 0 1 13 -13 Z" fill="#e6e0cc"/><ellipse cx="19" cy="22" rx="3.2" ry="3.8" fill="#22281f"/><ellipse cx="29" cy="22" rx="3.2" ry="3.8" fill="#22281f"/><path d="M24 26 l-2 4 h4 Z" fill="#22281f"/><path d="M19 33 v5 M24 33 v5 M29 33 v5" stroke="#bdb59f" stroke-width="1.4"/></symbol>
+<symbol id="i-tooth" viewBox="0 0 48 48"><path d="M18 10 h12 l-2 14 c-1 6 -3 10 -4 13 c-1 2 -3 1 -3 -1 c0 -5 -1 -10 -3 -13 Z" fill="#f1ecdc"/><path d="M20 14 h8" stroke="#cfc7b0" stroke-width="1.2"/></symbol>
+<symbol id="i-head" viewBox="0 0 48 48"><circle cx="24" cy="21" r="11" fill="#b98a6a"/><path d="M18 30 v8 h12 v-8" fill="#a97a5a"/><circle cx="20" cy="21" r="1.4" fill="#2a1a12"/><circle cx="28" cy="21" r="1.4" fill="#2a1a12"/><path d="M20 26 q4 3 8 0" stroke="#7a4a33" stroke-width="1.4" fill="none"/></symbol>
+<symbol id="i-pelt" viewBox="0 0 48 48"><path d="M24 7 c6 0 8 5 12 6 c5 1 8 6 5 10 c-2 3 -7 2 -8 6 c-1 5 -5 12 -9 12 c-4 0 -8 -7 -9 -12 c-1 -4 -6 -3 -8 -6 c-3 -4 0 -9 5 -10 c4 -1 6 -6 12 -6 Z" fill="currentColor"/><path d="M17 20 q7 4 14 0 M18 28 q6 3 12 0" stroke="rgba(0,0,0,.22)" stroke-width="1.2" fill="none"/></symbol>
+<symbol id="i-lizard" viewBox="0 0 48 48"><path d="M7 32 q7 -9 16 -4 q5 3 10 1" stroke="#7f9a4f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M17 28 l-4 9 M26 28 l3 9 M19 25 l-2 -6 M26 25 l4 -6" stroke="#7f9a4f" stroke-width="2.4" stroke-linecap="round"/><circle cx="36" cy="27" r="4" fill="#7f9a4f"/><circle cx="38" cy="26" r="1" fill="#20301a"/></symbol>
+<symbol id="i-rabbit" viewBox="0 0 48 48"><ellipse cx="23" cy="31" rx="10" ry="8" fill="#cfc3ae"/><circle cx="32" cy="24" r="6" fill="#ddd2bf"/><path d="M30 19 q-2 -9 1 -11 q3 3 2 11" fill="#ddd2bf"/><path d="M34 19 q1 -9 4 -10 q1 4 -1 11" fill="#ddd2bf"/><circle cx="34" cy="23" r="1" fill="#2a2a2a"/><circle cx="12" cy="34" r="3" fill="#f0e8d8"/></symbol>
+<symbol id="i-deer" viewBox="0 0 48 48"><path d="M21 41 v-10 q0 -6 4 -8 q3 -2 4 -6" stroke="#a9793f" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M29 17 q-4 -8 -9 -9 M29 17 q3 -8 8 -8 M24 12 q-3 -3 -7 -3 M34 11 q2 -3 6 -2" stroke="#c9a06a" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="29" cy="21" rx="6" ry="7" fill="#b98a55"/><circle cx="27" cy="20" r="1.1" fill="#221a12"/></symbol>
+<symbol id="i-boar" viewBox="0 0 48 48"><path d="M9 19 q8 -9 19 -5 q8 4 10 10 q2 6 -4 8 q-8 4 -17 0 q-8 -4 -8 -13 Z" fill="#8a6a52"/><path d="M11 26 q-5 2 -4 7 q4 -1 6 -4" fill="#e8ddc8"/><circle cx="31" cy="20" r="1.4" fill="#221a12"/><path d="M35 27 q4 0 5 4" stroke="#e8ddc8" stroke-width="2.4" stroke-linecap="round" fill="none"/></symbol>
+<symbol id="i-raccoon" viewBox="0 0 48 48"><circle cx="24" cy="25" r="13" fill="#9aa0a3"/><path d="M12 20 q12 -10 24 0 q-3 6 -12 6 q-9 0 -12 -6 Z" fill="#2f3437"/><circle cx="19" cy="23" r="2" fill="#e8e4d8"/><circle cx="29" cy="23" r="2" fill="#e8e4d8"/><path d="M24 27 l-2 3 h4 Z" fill="#2f3437"/><path d="M11 16 q4 -4 8 -2 M37 16 q-4 -4 -8 -2" stroke="#6d7477" stroke-width="2" fill="none"/></symbol>
+<symbol id="i-aloe" viewBox="0 0 48 48"><path d="M24 38 L24 20" stroke="#5f8a4a" stroke-width="3.4" stroke-linecap="round"/><path d="M24 34 L14 22 M24 34 L34 22 M24 32 L10 32 M24 32 L38 32 M24 36 L18 41 M24 36 L30 41" stroke="#7fae62" stroke-width="3.2" stroke-linecap="round"/><path d="M24 22 l-2 -8 M24 22 l3 -7" stroke="#a9cf8c" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-marigold" viewBox="0 0 48 48"><g fill="#e5a13a"><circle cx="24" cy="12" r="5"/><circle cx="33" cy="16" r="5"/><circle cx="36" cy="25" r="5"/><circle cx="32" cy="33" r="5"/><circle cx="24" cy="36" r="5"/><circle cx="16" cy="33" r="5"/><circle cx="12" cy="25" r="5"/><circle cx="15" cy="16" r="5"/></g><circle cx="24" cy="24" r="4.6" fill="#b8761a"/><circle cx="24" cy="24" r="1.8" fill="#f0c063"/></symbol>
+<symbol id="i-coneflower" viewBox="0 0 48 48"><g fill="#e9e5d2"><ellipse cx="17" cy="16" rx="4" ry="7" transform="rotate(-30 17 16)"/><ellipse cx="31" cy="16" rx="4" ry="7" transform="rotate(30 31 16)"/><ellipse cx="12" cy="26" rx="4" ry="7"/><ellipse cx="36" cy="26" rx="4" ry="7"/><ellipse cx="18" cy="34" rx="4" ry="7" transform="rotate(30 18 34)"/><ellipse cx="30" cy="34" rx="4" ry="7" transform="rotate(-30 30 34)"/></g><circle cx="24" cy="24" r="6" fill="#c9762e"/><circle cx="22" cy="22" r="1" fill="#e8a45c"/><circle cx="26" cy="25" r=".9" fill="#e8a45c"/></symbol>
+<symbol id="i-chicory" viewBox="0 0 48 48"><g fill="#7d92c9"><ellipse cx="18" cy="17" rx="4" ry="6.5" transform="rotate(-35 18 17)"/><ellipse cx="30" cy="17" rx="4" ry="6.5" transform="rotate(35 30 17)"/><ellipse cx="14" cy="27" rx="4" ry="6.5"/><ellipse cx="34" cy="27" rx="4" ry="6.5"/><ellipse cx="20" cy="33" rx="4" ry="6.5" transform="rotate(25 20 33)"/><ellipse cx="28" cy="33" rx="4" ry="6.5" transform="rotate(-25 28 33)"/></g><circle cx="24" cy="24" r="4.4" fill="#c9d4ef"/><circle cx="24" cy="24" r="1.6" fill="#8fa3d4"/></symbol>
+<symbol id="i-berries" viewBox="0 0 48 48"><g fill="currentColor"><circle cx="18" cy="24" r="6"/><circle cx="30" cy="22" r="5.5"/><circle cx="26" cy="33" r="5"/><circle cx="15" cy="34" r="4"/></g><path d="M24 14 q4 -6 9 -6" stroke="#6f9a4f" stroke-width="2" fill="none"/><path d="M23 17 q-4 -4 -8 -3" stroke="#6f9a4f" stroke-width="2" fill="none"/></symbol>
+<symbol id="i-mushroom" viewBox="0 0 48 48"><path d="M12 24 a12 12 0 0 1 24 0 Z" fill="currentColor"/><path d="M21 24 h6 v12 a3 3 0 0 1 -6 0 Z" fill="#e6ddc6"/><circle cx="18" cy="20" r="1.6" fill="#f2e9d8"/><circle cx="27" cy="18" r="1.4" fill="#f2e9d2"/><circle cx="30" cy="22" r="1.2" fill="#f2e9d2"/></symbol>
+<symbol id="i-axe" viewBox="0 0 48 48"><path d="M14 40 L30 12" stroke="#a9793f" stroke-width="4.4" stroke-linecap="round"/><path d="M26 8 q10 2 12 10 q-8 6 -16 4 q-2 -8 4 -14 Z" fill="#b8bcb8"/><path d="M29 12 q6 2 7 7" stroke="#e2e5e2" stroke-width="1.6" fill="none"/></symbol>
+<symbol id="i-club" viewBox="0 0 48 48"><path d="M14 40 L30 15" stroke="#a9793f" stroke-width="4.4" stroke-linecap="round"/><circle cx="33" cy="13" r="7" fill="#e6e0cc"/><circle cx="31" cy="12" r="1.4" fill="#22281f"/><circle cx="36" cy="12" r="1.4" fill="#22281f"/><path d="M31 16 h4" stroke="#22281f" stroke-width="1.2"/></symbol>
+<symbol id="i-sling" viewBox="0 0 48 48"><path d="M24 41 V26 M24 26 L14 10 M24 26 L34 10" stroke="#a9793f" stroke-width="3.4" stroke-linecap="round"/><path d="M14 10 q10 8 20 0" stroke="#8a5a33" stroke-width="2" fill="none"/><ellipse cx="24" cy="19" rx="4" ry="3" fill="#8b918c"/></symbol>
+<symbol id="i-bow" viewBox="0 0 48 48"><path d="M33 8 q-14 16 0 32" stroke="#a9793f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M33 8 L33 40" stroke="#e6e0cc" stroke-width="1.4"/><path d="M20 24 h20" stroke="#c9a06a" stroke-width="2"/><path d="M40 24 l-4 -3 v6 Z" fill="#c9a06a"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 48 48"><path d="M8 36 L36 12" stroke="#b08048" stroke-width="2.6" stroke-linecap="round"/><path d="M36 8 l5 5 l-6 1 Z" fill="#c9cdc7"/><path d="M10 30 l6 4 M12 34 l5 3 M8 32 l6 4" stroke="#d9e3e8" stroke-width="2"/></symbol>
+<symbol id="i-spear" viewBox="0 0 48 48"><path d="M10 40 L32 14" stroke="#b08048" stroke-width="3.4" stroke-linecap="round"/><path d="M31 8 l9 9 l-9 3 l-3 -3 Z" fill="#c9cdc7"/><path d="M30 20 l4 4" stroke="#6f4a28" stroke-width="2"/></symbol>
+<symbol id="i-molotov" viewBox="0 0 48 48"><rect x="21" y="6" width="6" height="8" fill="#5b4a2f"/><path d="M20 14 h8 v6 l4 6 v14 a3 3 0 0 1 -3 3 h-10 a3 3 0 0 1 -3 -3 V26 l4 -6 Z" fill="#6b7a52"/><rect x="17" y="28" width="14" height="8" fill="#d9c48a"/><path d="M30 14 q6 -4 4 -8 q6 6 0 10" fill="#e0a83c"/></symbol>
+<symbol id="i-bomb" viewBox="0 0 48 48"><circle cx="23" cy="28" r="13" fill="#33383a"/><circle cx="19" cy="24" r="4" fill="#565d60" opacity=".7"/><rect x="20" y="11" width="6" height="6" fill="#7a5a33"/><path d="M26 12 q6 -6 10 0" stroke="#c9a06a" stroke-width="2" fill="none"/><circle cx="37" cy="10" r="2.4" fill="#e0a83c"/></symbol>
+<symbol id="i-armor" viewBox="0 0 48 48"><path d="M16 12 l8 -3 l8 3 q4 12 0 24 l-8 4 l-8 -4 q-4 -12 0 -24 Z" fill="#c9a35e"/><path d="M24 12 v26" stroke="#8a6a33" stroke-width="1.4"/><path d="M16 20 q8 4 16 0" stroke="#8a6a33" stroke-width="1.2" fill="none" opacity=".7"/></symbol>
+<symbol id="i-bag" viewBox="0 0 48 48"><path d="M14 20 q10 -6 20 0 l3 14 a6 6 0 0 1 -6 6 h-14 a6 6 0 0 1 -6 -6 Z" fill="#b98a55"/><path d="M14 20 q10 -6 20 0" stroke="#e0c18e" stroke-width="2" fill="none"/><path d="M18 20 q6 4 12 0" stroke="#7a5228" stroke-width="1.6" fill="none"/><circle cx="24" cy="31" r="2" fill="#e6d3ae"/></symbol>
+<symbol id="i-waterskin" viewBox="0 0 48 48"><path d="M18 12 h12 v6 q6 6 6 14 a12 12 0 0 1 -24 0 q0 -8 6 -14 Z" fill="#a9784a"/><path d="M18 12 q0 -4 6 -4 q6 0 6 4" fill="none" stroke="#6f4a28" stroke-width="2"/><path d="M29 30 q4 2 4 7" stroke="#c9a06a" stroke-width="1.6" fill="none"/><path d="M20 26 q-3 6 0 10" stroke="#d9b982" stroke-width="2" fill="none" opacity=".6"/></symbol>
+<symbol id="i-fire" viewBox="0 0 48 48"><path d="M24 8 q10 10 10 20 a10 10 0 0 1 -20 0 q0 -7 5 -12 q1 6 5 8 q3 -8 0 -16 Z" fill="#e08a33"/><path d="M24 24 q5 4 5 9 a5 5 0 0 1 -10 0 q0 -4 5 -9 Z" fill="#f5d27a"/></symbol>
+<symbol id="i-shelter" viewBox="0 0 48 48"><path d="M6 38 L24 12 L42 38 Z" fill="#7a5a33"/><path d="M24 12 L24 38" stroke="#5c421f" stroke-width="1.4"/><path d="M10 36 q14 -6 28 0" stroke="#a9793f" stroke-width="2" fill="none"/><path d="M18 38 v-8 h12 v8" fill="#2a2016"/></symbol>
+<symbol id="i-trap" viewBox="0 0 48 48"><path d="M6 38 h36" stroke="#8a5a33" stroke-width="3"/><path d="M10 38 l4 -12 l3 12 M18 38 l4 -16 l3 16 M26 38 l4 -12 l3 12 M34 38 l2 -8 l2 8" stroke="#c9cdc7" stroke-width="2.4" fill="none" stroke-linejoin="round"/><path d="M8 26 h32" stroke="#a9793f" stroke-width="2.2"/></symbol>
+<symbol id="i-repair" viewBox="0 0 48 48"><path d="M14 34 L30 18" stroke="#a9793f" stroke-width="4" stroke-linecap="round"/><path d="M28 10 q8 -2 10 4 l-6 3 l-3 -1 l-2 4 l-4 -3 Z" fill="#b8bcb8"/><path d="M10 30 l6 6 l-4 4 l-6 -6 Z" fill="#8b918c"/></symbol>
+<symbol id="i-med" viewBox="0 0 48 48"><path d="M20 10 h8 v10 l6 8 v12 a4 4 0 0 1 -4 4 h-12 a4 4 0 0 1 -4 -4 V28 l6 -8 Z" fill="#cfd8d2" opacity=".92"/><path d="M16 30 h16 v10 a2 2 0 0 1 -2 2 h-12 a2 2 0 0 1 -2 -2 Z" fill="#7fae62"/><path d="M22 34 h4 v3 h3 v4 h-3 v3 h-4 v-3 h-3 v-4 h3 Z" fill="#f2f0e4"/></symbol>
+<symbol id="i-gun" viewBox="0 0 48 48"><path d="M8 22 h26 l4 4 v4 h-8 l-3 8 h-6 l2 -8 h-15 Z" fill="#8b6a45"/><path d="M32 20 h8 v6 h-8" fill="#b8bcb8"/><path d="M14 26 q4 6 10 6" stroke="#5c421f" stroke-width="1.6" fill="none"/></symbol>
+<symbol id="i-flashlight" viewBox="0 0 48 48"><rect x="9" y="19" width="26" height="11" rx="3" fill="#4a5154"/><path d="M35 17 h6 v15 h-6 Z" fill="#c9c4b4"/><path d="M41 19 l5 4 v6 l-5 4 Z" fill="#f2e2a8" opacity=".8"/><rect x="14" y="22" width="4" height="5" rx="1" fill="#8b918c"/></symbol>
+<symbol id="i-cold" viewBox="0 0 48 48"><g stroke="#86b7c9" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M24 8 v32 M10 16 l28 16 M38 16 L10 32"/><path d="M24 8 l-3 5 M24 8 l3 5 M24 40 l-3 -5 M24 40 l3 -5"/></g></symbol>
+<symbol id="i-toy" viewBox="0 0 48 48"><circle cx="24" cy="20" r="9" fill="#b98a55"/><circle cx="21" cy="19" r="1.4" fill="#2a1a12"/><circle cx="27" cy="19" r="1.4" fill="#2a1a12"/><path d="M21 24 q3 2 6 0" stroke="#2a1a12" stroke-width="1.2" fill="none"/><circle cx="16" cy="13" r="4" fill="#b98a55"/><circle cx="32" cy="13" r="4" fill="#b98a55"/><rect x="19" y="29" width="10" height="9" rx="3" fill="#8a6a52"/></symbol>
+<symbol id="i-paint" viewBox="0 0 48 48"><path d="M12 20 h24 l-3 18 h-18 Z" fill="#5a6fa8"/><ellipse cx="24" cy="20" rx="12" ry="4" fill="#7d92c9"/><path d="M24 12 v8" stroke="#a9793f" stroke-width="2"/><path d="M16 26 q8 4 16 0" stroke="#cfd8f2" stroke-width="1.6" fill="none"/></symbol>
+<symbol id="i-pine" viewBox="0 0 40 70"><path d="M20 0 L33 26 H26 L38 48 H24 L24 70 H16 L16 48 H2 L14 26 H7 Z" fill="currentColor"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">The Forest · Survival Field Guide</div>
+  <h1>森林 <span>生存手册</span></h1>
+  <p class="lede">一页看完：全部合成配方、35 种材料获取位置、建筑与陷阱消耗、刷材料路线。图标为手册风格绘制，可当开荒速查表。</p>
+  <svg class="heroArt" viewBox="0 0 860 200" role="img" aria-label="夜晚森林、篝火与帐篷的插画">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1611"/><stop offset="1" stop-color="#1a2b1d"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#e0a83c" stop-opacity=".55"/><stop offset="1" stop-color="#e0a83c" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="860" height="200" fill="url(#sky)"/>
+    <circle cx="690" cy="46" r="22" fill="#e7e6cf" opacity=".9"/>
+    <circle cx="681" cy="40" r="20" fill="#0c1811"/>
+    <path d="M0 138 L90 96 L180 140 L270 108 L380 148 L470 116 L570 150 L660 120 L760 148 L860 122 V200 H0Z" fill="#102018"/>
+    <path d="M0 158 L110 128 L220 164 L330 136 L450 168 L560 140 L680 166 L790 140 L860 158 V200 H0Z" fill="#0b1810"/>
+    <g color="#0a150e"><use href="#i-pine" x="16" y="84" width="36" height="64"/><use href="#i-pine" x="44" y="74" width="46" height="80"/><use href="#i-pine" x="96" y="92" width="30" height="52"/><use href="#i-pine" x="130" y="80" width="42" height="72"/><use href="#i-pine" x="186" y="96" width="28" height="48"/><use href="#i-pine" x="252" y="86" width="36" height="62"/><use href="#i-pine" x="300" y="76" width="44" height="76"/><use href="#i-pine" x="536" y="88" width="34" height="58"/><use href="#i-pine" x="590" y="78" width="44" height="76"/><use href="#i-pine" x="646" y="94" width="28" height="48"/><use href="#i-pine" x="770" y="80" width="42" height="72"/><use href="#i-pine" x="816" y="92" width="32" height="54"/></g>
+    <path d="M96 52 L250 40" stroke="#cfd8c4" stroke-width="1.4" opacity=".3"/>
+    <path d="M60 58 l38 -8 l10 6 l-40 6 Z" fill="#1c2a20"/>
+    <path d="M690 168 L724 132 L758 168 Z" fill="#1a2a1d"/><path d="M710 168 L724 146 L738 168 Z" fill="#e0a83c" opacity=".5"/>
+    <ellipse cx="470" cy="176" rx="90" ry="26" fill="url(#glow)"/>
+    <path d="M470 148 q12 14 12 24 a12 12 0 0 1 -24 0 q0 -10 12 -24 Z" fill="#e08a33"/>
+    <path d="M470 160 q6 8 6 14 a6 6 0 0 1 -12 0 q0 -6 6 -14 Z" fill="#f6d98a"/>
+    <path d="M446 182 l48 -8 M446 174 l48 8" stroke="#6b4a28" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 182 H860 V200 H0Z" fill="#0a130d"/>
+  </svg>
+  <div class="tags"><span class="tag"><b>35</b> 种材料</span><span class="tag"><b>46</b> 条配方</span><span class="tag"><b>40+</b> 建筑</span><span class="tag">v1.0+</span></div>
+</header>
+<nav class="toc"><a href="#start">开局</a><a href="#materials">材料</a><a href="#recipes">配方</a><a href="#build">建筑</a><a href="#route">路线</a><a href="#tips">战斗</a><a href="#gear">装备</a><a href="#rare">稀缺品</a></nav>
+<main>
+<section id="start">
+<h2><span class="n">01</span>开局第一课</h2>
+<p class="lede2">绝大多数死亡不是打不过，而是渴死、冻死、迷路。先把“活下去”的底盘搭好，再谈探索。</p>
+<div class="cols">
+ <div class="card"><h4>第 1 小时 · 落地</h4><ol>
+  <li><b>拿飞机斧</b>：坠机点旁，前期唯一可靠的砍树工具。</li>
+  <li><b>沿海搜行李箱</b>：布、酒、胶带、硬币、手表全在这里。</li>
+  <li><b>砍灌木</b>：木棍 + 树叶，顺手捡石头。</li>
+  <li><b>合成石斧</b>：木棍 + 石头 + 绳子（绳子先靠捡）。</li>
+ </ol></div>
+ <div class="card"><h4>第 1 夜 · 别乱跑</h4><ol>
+  <li><b>基础火</b>：树叶×7 + 木棍×2，打火机点燃。</li>
+  <li><b>临时棚</b>：树叶×26 + 木棍×14，能睡觉存档。</li>
+  <li><b>做火把</b>：木棍 + 布，夜里比打火机亮。</li>
+  <li>听到脚步声就回营地，别在树林里追声音。</li>
+ </ol></div>
+ <div class="card"><h4>第 1 周 · 起飞</h4><ol>
+  <li><b>扩容四件套</b>：袋子、木棍袋、小石袋、水袋。</li>
+  <li><b>水源与食物</b>：雨水收集器 + 干燥架 + 火坑。</li>
+  <li><b>护甲</b>：蜥蜴皮直接穿，20 点护甲很便宜。</li>
+  <li><b>下第一个洞穴</b>：现代斧 / 武士刀 / 电路板。</li>
+ </ol></div>
+</div>
+<div class="callout"><b>难度提示：</b>普通难度以上野人会主动攻营。营地选开阔地、背靠岩壁，门口留一条“尖刺走廊”，比四面围墙更好用。</div>
+</section>
+
+<section id="materials">
+<h2><span class="n">02</span>材料图鉴</h2>
+<p class="lede2">上限是“基础值 → 做了对应背包后的值”。岛上材料会再生，别省着用。</p>
+<div class="mats" id="matgrid"></div>
+<div class="callout"><b>采集提醒：</b>浆果和蘑菇必须先把“袋子”拿在手上再按 E，否则会当场吃掉；毒蘑菇也会真的让你中毒。</div>
+</section>
+
+<section id="recipes">
+<h2><span class="n">03</span>全部合成配方</h2>
+<p class="lede2">把材料逐个右键放到背包中央的合成毯上，出现齿轮后右键齿轮；成品再右键收进背包。放错材料不会消耗。</p>
+<div class="search"><input id="q" type="search" placeholder="搜索材料或配方，例如：胶带、骨甲、水袋…"><span id="qcount"></span></div>
+<div id="recs"></div>
+<div class="callout"><b>提示：</b>同一把武器可以反复强化，伤害与速度两条路线会互相拉扯；火焰附加只是缠布，烧完要重新缠。</div>
+</section>
+
+<section id="build">
+<h2><span class="n">04</span>建筑与陷阱</h2>
+<p class="lede2">按 B 打开生存手册，选蓝图放置，再按 E 逐次添加材料。“∞”表示按长度或格数消耗。</p>
+<div id="buildlist"></div>
+<div class="callout"><b>营地公式：</b>小木屋（存档）＋ 火坑（照明/烹饪/取暖）＋ 雨水收集器 ×2 ＋ 干燥架 ＋ 门口尖刺排。先求活，再扩建。</div>
+</section>
+
+<section id="route">
+<h2><span class="n">05</span>材料获取路线</h2>
+<p class="lede2">按“先近后远、先安全后危险”的顺序跑，一天一条线，别贪。</p>
+<div class="routes">
+ <div class="route"><div class="num">ROUTE A</div><h4>海滩线 · 第 1 天</h4><ol>
+  <li>沿沙滩走，行李箱密度全岛最高</li>
+  <li>海龟 → 龟壳（只需要 1 个）</li>
+  <li>用木棍/矛戳沙地找硬币</li>
+  <li>小船与游艇：绳子、酒、手表、信号枪</li>
+  <li>顺路捡小石子，弹弓弹药</li>
+ </ol></div>
+ <div class="route"><div class="num">ROUTE B</div><h4>野人村 · 第 2–4 天</h4><ol>
+  <li>拆图腾：木棍、头骨、酒、布</li>
+  <li>帐篷/行李箱：胶带、电路板</li>
+  <li>白天潜入，夜里野人回村</li>
+  <li>拿到绳子和头骨就走，别过夜</li>
+ </ol></div>
+ <div class="route"><div class="num">ROUTE C</div><h4>洞穴 · 第 3 天起</h4><ol>
+  <li>必带：火把、护甲、弓+箭、药</li>
+  <li>行李箱出布/胶带/手表/硬币</li>
+  <li>现代斧、武士刀、电锯、现代弓、攀爬斧</li>
+  <li>炸裂纹岩箱拿燧发枪部件</li>
+  <li>深处要潜水器；蘑菇、雪莓</li>
+ </ol></div>
+ <div class="route"><div class="num">ROUTE D</div><h4>雪山 · 第 1 周后</h4><ol>
+  <li>保暖服或火堆，别湿身进去</li>
+  <li>浣熊、雪莓</li>
+  <li>能见度低，沿山脊走，别下沟</li>
+ </ol></div>
+</div>
+<div class="callout"><b>刷新机制：</b>进出洞穴出入口会重置洞内行李箱与散落物——想刷胶带、布、手表，记住一个洞口反复进出即可。村庄/营地的散落物在读档后刷新。</div>
+</section>
+
+<section id="tips">
+<h2><span class="n">06</span>战斗与生存要点</h2>
+<div class="cols">
+ <div class="card"><h4>战斗</h4><ul>
+  <li><b>先射腿</b>再近战，野人倒地可以直接处决。</li>
+  <li><b>燃烧瓶</b>专治成群；毒箭只射一箭，效果不叠加。</li>
+  <li><b>骨甲 40 点</b>，开打前换甲；保暖服会顶掉护甲。</li>
+  <li><b>打不过就跑</b>：野人追击距离有限，绕树甩掉。</li>
+  <li><b>头炸弹</b>当诱饵雷：落地后野人会围过去。</li>
+ </ul></div>
+ <div class="card"><h4>生存</h4><ul>
+  <li>生肉、脏水会掉状态；<b>火坑 + 锅烧水</b>最稳。</li>
+  <li>湿身 + 夜晚掉体温，<b>火边烤干</b>再赶路。</li>
+  <li><b>芦荟</b>能解中毒，进洞穴前留两株。</li>
+  <li><b>每天回营睡觉</b>存档，死了不亏进度。</li>
+  <li>多造<b>雨水收集器</b>，水袋永远灌满。</li>
+ </ul></div>
+</div>
+</section>
+
+<section id="gear">
+<h2><span class="n">07</span>捡到就赚：非合成装备</h2>
+<p class="lede2">这些不能做，只能找。位置以 v1.0 为准，难度和版本会略有变化。</p>
+<div class="tw"><table>
+<thead><tr><th>物品</th><th>位置</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td><b>飞机斧</b></td><td>坠机点旁</td><td>开局就能拿</td></tr>
+<tr><td><b>现代斧</b></td><td>洞穴（海滩一带）</td><td>挥速最快的斧</td></tr>
+<tr><td><b>武士刀</b></td><td>洞穴 1，水边尸体旁</td><td>旁边常有一堆手表</td></tr>
+<tr><td><b>电锯</b></td><td>洞穴</td><td>砍树最快</td></tr>
+<tr><td><b>现代弓</b></td><td>洞穴</td><td>伤害最高的弓</td></tr>
+<tr><td><b>十字弓</b></td><td>洞穴 / 村庄</td><td>可装普通箭</td></tr>
+<tr><td><b>攀爬斧</b></td><td>洞穴</td><td>爬岩壁进隐藏区</td></tr>
+<tr><td><b>信号枪</b></td><td>洞穴 / 游艇</td><td>照明弹能点燃目标</td></tr>
+<tr><td><b>潜水器</b></td><td>洞穴水下</td><td>延长潜水时间</td></tr>
+<tr><td><b>地图 / 指南针</b></td><td>洞穴</td><td>先拿地图，少走冤枉路</td></tr>
+<tr><td><b>燧发枪部件 ×8</b></td><td>洞穴裂纹岩箱</td><td>需要用炸弹炸开</td></tr>
+<tr><td><b>钥匙卡 / 神器</b></td><td>剧情地点</td><td>结局相关</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="rare">
+<h2><span class="n">08</span>稀缺材料用在哪</h2>
+<div class="tw"><table>
+<thead><tr><th>材料</th><th>主要用途</th><th>建议</th></tr></thead>
+<tbody>
+<tr><td><b>电工胶带</b></td><td>弹弓、炸弹、手电改装</td><td>全游戏最稀缺，先弹弓再炸弹</td></tr>
+<tr><td><b>电路板</b></td><td>炸弹</td><td>只此一用，别乱花</td></tr>
+<tr><td><b>手表</b></td><td>炸弹</td><td>武士刀旁可刷一批</td></tr>
+<tr><td><b>硬币</b></td><td>炸弹 ×5</td><td>海滩沙里可刷</td></tr>
+<tr><td><b>酒</b></td><td>燃烧瓶、火箭、燃烧矛、伤害强化</td><td>别当水喝，会掉体力上限</td></tr>
+<tr><td><b>树液</b></td><td>所有强化、修理工、粘弹、染料</td><td>砍树顺手攒，越多越好</td></tr>
+<tr><td><b>布</b></td><td>绳×7、弓、火把、燃烧瓶、骨甲</td><td>永远缺，见箱就搜</td></tr>
+<tr><td><b>龟壳</b></td><td>雨水收集器</td><td>手上只能拿 1 个</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<footer class="foot"><span>森林 The Forest · 生存手册｜插图为本手册绘制的风格化图标，非游戏截图</span><span>数值以 v1.0+ 为准，版本差异以游戏内《生存手册》为准 · <a href="#start">回到顶部</a></span></footer>
+</div>
+<script>
+const MATS=[
+{id:'stick',n:'木棍',e:'Stick',cap:'10 → 20',where:'砍灌木/小树、地面捡、拆野人图腾',use:'石斧、弓、火把、箭，几乎所有配方'},
+{id:'log',n:'原木',e:'Log',cap:'2（双手）',where:'砍大树，需要斧或电锯',use:'墙、地板、屋顶、家具'},
+{id:'rock',n:'石头',e:'Rock',cap:'5 → 10',where:'地面、海滩、洞穴散落',use:'石斧、修理工、火坑、石墙'},
+{id:'srock',n:'小石子',e:'Small Rock',cap:'10 → 25',where:'海滩、河床',use:'弹弓弹药；不能由石头分解'},
+{id:'leaf',n:'树叶',e:'Leaf',cap:'∞',where:'砍灌木/藤蔓自动获得，也可捡',use:'生火、隐形甲、临时棚'},
+{id:'sap',n:'树液',e:'Tree Sap',cap:'∞',where:'砍树掉落；建树液采集器可持续收',use:'武器强化、修理工、粘弹、染料'},
+{id:'cloth',n:'布',e:'Cloth',cap:'∞',where:'行李箱、海滩、野人村、洞穴木箱',use:'绳×7、弓、火把、燃烧瓶、骨甲'},
+{id:'rope',n:'绳子',e:'Rope',cap:'4',where:'野人村、洞穴、船/游艇；7 布可合成',use:'石斧、弓、水袋、雪鞋、矛袋'},
+{id:'feather',n:'羽毛',e:'Feather',cap:'∞',where:'射鸟（海鸥/乌鸦）掉落',use:'箭×5、速度强化'},
+{id:'booze',n:'酒',e:'Booze',cap:'7',where:'飞机残骸、行李箱、海滩、图腾、游艇',use:'燃烧瓶、炸弹、伤害强化'},
+{id:'coin',n:'硬币',e:'Coins',cap:'∞',where:'海滩沙里（棍/矛戳）、行李箱、洞穴',use:'炸弹 ×5'},
+{id:'watch',n:'手表',e:'Wrist Watch',cap:'5',where:'死者尸体、行李箱、洞穴（武士刀旁）',use:'炸弹'},
+{id:'board',n:'电路板',e:'Circuit Board',cap:'5',where:'砸笔记本电脑/电路板箱、驾驶舱、洞穴',use:'炸弹'},
+{id:'tape',n:'电工胶带',e:'Electrical Tape',cap:'∞',where:'行李箱、集装箱、营地；洞穴可刷新',use:'弹弓、炸弹、手电改装'},
+{id:'cash',n:'纸币',e:'Cash',cap:'∞',where:'行李箱、洞穴、海滩',use:'当树叶烧火；实验室买苏打'},
+{id:'battery',n:'电池',e:'Battery',cap:'∞',where:'洞穴、行李箱',use:'给手电筒充电'},
+{id:'shell',n:'龟壳',e:'Turtle Shell',cap:'1',where:'海滩海龟，击杀后剥取',use:'雨水收集器、可当盾'},
+{id:'bone',n:'骨头',e:'Bone',cap:'15',where:'烧尸体/四肢、洞穴骨架、长时间风干',use:'升级矛×3、骨箭×5、骨甲×6'},
+{id:'skull',n:'头骨',e:'Skull',cap:'4',where:'烧头/尸体、拆图腾',use:'骨棒、骨灯、装饰'},
+{id:'tooth',n:'牙齿',e:'Teeth',cap:'∞',where:'近战打野人约 10–15% 掉落',use:'伤害强化（用最弱的棍刷）'},
+{id:'head',n:'头',e:'Head',cap:'1',where:'分解野人尸体',use:'头炸弹、图腾'},
+{id:'rabbit',n:'兔皮',e:'Rabbit Fur',cap:'10',where:'兔子（弹弓/箭/兔笼）',use:'袋子、箭袋、兔靴、保暖服',c:'#cfc3ae'},
+{id:'lizard',n:'蜥蜴皮',e:'Lizard Skin',cap:'10',where:'蜥蜴/鳄鱼（海滩、水边）',use:'蜥蜴甲、隐形甲',c:'#7f9a4f'},
+{id:'deer',n:'鹿皮',e:'Deer Skin',cap:'10',where:'鹿（林间空地）',use:'水袋、矛袋、保暖服、长椅',c:'#b98a55'},
+{id:'boar',n:'猪皮',e:'Boar Skin',cap:'10',where:'野猪（森林）',use:'石袋、矛袋、保暖服',c:'#8a6a52'},
+{id:'raccoon',n:'浣熊皮',e:'Raccoon Skin',cap:'10',where:'浣熊（夜间/树林）',use:'保暖服',c:'#9aa0a3'},
+{id:'aloe',n:'芦荟',e:'Aloe Vera',cap:'10',where:'大树根部、林间地面',use:'药、能量混合+、解中毒'},
+{id:'marigold',n:'万寿菊',e:'Marigold',cap:'10',where:'橙色小花，林间遍地',use:'药、橙色染料'},
+{id:'coneflower',n:'松果菊',e:'Coneflower',cap:'10',where:'白橙色花，林间',use:'药+、能量混合'},
+{id:'chicory',n:'菊苣',e:'Chicory',cap:'10',where:'蓝色花，林间',use:'能量混合'},
+{id:'blueberry',n:'蓝莓',e:'Blueberry',cap:'30',where:'蓝色浆果灌木',use:'吃、蓝色染料、花园种植',c:'#5a6fa8'},
+{id:'twinberry',n:'双生莓',e:'Twinberry',cap:'30',where:'成对黑果灌木（需袋子采）',use:'毒箭、淬毒',c:'#4a3a5c'},
+{id:'snowberry',n:'雪莓',e:'Snowberry',cap:'30',where:'白色浆果，雪地/洞穴',use:'毒箭、淬毒',c:'#e8e6da'},
+{id:'amanita',n:'毒蝇伞',e:'Amanita',cap:'10',where:'红伞白点蘑菇（需袋子采）',use:'毒箭、淬毒',c:'#b8432f'},
+{id:'jack',n:'杰克灯笼菇',e:'Jack Mushroom',cap:'10',where:'橙色发光菇，洞穴',use:'毒箭、淬毒',c:'#d98a2b'}
+];
+const RECS=[
+{name:'武器与工具',icon:'axe',items:[
+{n:'石斧',en:'Crafted Axe',icon:'axe',m:[['木棍','stick',1],['石头','rock',1],['绳子','rope',1]],note:'砍树比飞机斧快；攻速最慢，可升级、可染色。'},
+{n:'骨棒',en:'Crafted Club',icon:'club',m:[['木棍','stick',1],['头骨','skull',1]],note:'慢速重击，前期破防好用。'},
+{n:'弹弓',en:'Slingshot',icon:'sling',m:[['木棍','stick',1],['布','cloth',1],['电工胶带','tape',1]],note:'用小石子当弹药；打兔子、蜥蜴、水里的鱼。'},
+{n:'弓',en:'Crafted Bow',icon:'bow',m:[['木棍','stick',1],['布','cloth',1],['绳子','rope',1]],note:'按 R 切换箭种；蓄力越满伤害越高。'},
+{n:'弱矛',en:'Weak Spear',icon:'spear',m:[['木棍','stick',2]],note:'可刺、可投、可格挡；叉鱼最省箭。'},
+{n:'升级矛',en:'Upgraded Spear',icon:'spear',m:[['弱矛','spear',1],['布','cloth',2],['骨头','bone',3]],note:'伤害与攻击距离提升。'},
+{n:'燃烧矛',en:'Incendiary Spear',icon:'spear',m:[['升级矛','spear',1],['布','cloth',1],['酒','booze',1]],note:'投出即点燃，落点持续燃烧。'},
+{n:'燧发枪',en:'Flintlock Pistol',icon:'gun',m:[['枪部件','gun',8]],note:'8 个部件在洞穴裂纹岩箱里，炸开取得；需要燧发枪弹药。'},
+{n:'木雕玩具',en:'Toy',icon:'toy',m:[['玩具部件','toy',6]],note:'剧情收集品，集齐解锁 Steam 成就。'}
+]},
+{name:'箭矢与投掷物',icon:'arrow',items:[
+{n:'箭 ×5',en:'Arrows',icon:'arrow',m:[['木棍','stick',1],['羽毛','feather',5]],note:'一次做 5 支；射出的箭可以回收。'},
+{n:'骨箭 ×5',en:'Bone Arrows',icon:'arrow',m:[['木棍','stick',1],['羽毛','feather',5],['骨头','bone',5]],note:'伤害约 +40%，打大型野人更划算。'},
+{n:'火箭 ×5',en:'Fire Arrows',icon:'arrow',m:[['任意箭','arrow',5],['布','cloth',1],['酒','booze',1]],note:'需要打火机点燃；命中后点燃目标。'},
+{n:'毒箭 ×5',en:'Poison Arrows',icon:'arrow',m:[['任意箭','arrow',5],['毒莓×4 / 毒菇×1','berries','']],note:'持续中毒并减速；效果不叠加，别连射。'}
+]},
+{name:'投掷物',icon:'bomb',items:[
+{n:'燃烧瓶',en:'Molotov',icon:'molotov',m:[['布','cloth',1],['酒','booze',1]],note:'投出前用打火机点燃；范围火，对群体最强。'},
+{n:'炸弹',en:'Bomb',icon:'bomb',m:[['酒','booze',1],['硬币','coin',5],['电路板','board',1],['手表','watch',1],['电工胶带','tape',1]],note:'约 4 秒后爆炸且会滚动；最多带 5 个。'},
+{n:'粘性炸弹',en:'Sticky Bomb',icon:'bomb',m:[['炸弹','bomb',1],['树液','sap',1]],note:'粘住目标立即爆炸，打单体、拆岩箱都好用。'},
+{n:'头炸弹',en:'Head Bomb',icon:'bomb',m:[['炸弹','bomb',1],['头','head',1]],note:'落地后吸引野人围观再炸，伤害更高。'}
+]},
+{name:'防具与衣物',icon:'armor',items:[
+{n:'蜥蜴皮甲',en:'Lizard Skin Armor',icon:'armor',m:[['蜥蜴皮','lizard',1]],note:'直接装备，20 护甲，死了也不心疼。'},
+{n:'隐形甲',en:'Stealth Armor',icon:'armor',m:[['蜥蜴皮','lizard',1],['树叶','leaf',15]],note:'20 护甲 + 潜行，野人视野更小。'},
+{n:'骨甲',en:'Bone Armor',icon:'armor',m:[['骨头','bone',6],['布','cloth',3]],note:'40 护甲，性价比最高的量产甲。'},
+{n:'兔毛靴',en:'Rabbit Fur Boots',icon:'armor',m:[['兔皮','rabbit',3],['绳子','rope',2]],note:'20 防寒 + 潜行；不能和雪鞋同时穿。'},
+{n:'雪鞋',en:'Snowshoes',icon:'armor',m:[['木棍','stick',5],['绳子','rope',2]],note:'雪地移动加速；不能和兔毛靴同时穿。'},
+{n:'保暖服',en:'Warmsuit',icon:'armor',m:[['浣熊皮','raccoon',1],['猪皮','boar',4],['鹿皮','deer',6],['兔皮','rabbit',1],['布','cloth',2],['绳子','rope',2]],note:'100 防寒；穿上会顶掉其他护甲，战斗前记得换回。'},
+{n:'怪诞护甲',en:'Creepy Armor',icon:'armor',m:[['变异体皮','pelt',1]],note:'击杀变异体后剥皮，直接装备，无需合成。'}
+]},
+{name:'背包与容器',icon:'bag',items:[
+{n:'袋子',en:'Pouch',icon:'bag',m:[['兔皮','rabbit',2]],note:'采浆果、蘑菇必备，否则会当场吃掉。'},
+{n:'木棍袋',en:'Stick Bag',icon:'bag',m:[['兔皮','rabbit',1],['绳子','rope',2],['布','cloth',3]],note:'木棍上限 10 → 20。'},
+{n:'石袋',en:'Rock Bag',icon:'bag',m:[['猪皮','boar',1],['绳子','rope',3],['布','cloth',1]],note:'石头上限 5 → 10。'},
+{n:'小石袋',en:'Small Rock Bag',icon:'bag',m:[['兔皮','rabbit',1],['绳子','rope',1]],note:'小石子上限 10 → 25。'},
+{n:'箭袋',en:'Quiver',icon:'bag',m:[['兔皮','rabbit',3],['绳子','rope',1]],note:'箭矢上限 30 → 50。'},
+{n:'矛袋',en:'Spear Bag',icon:'bag',m:[['猪皮','boar',2],['鹿皮','deer',2],['布','cloth',2],['绳子','rope',3]],note:'弱矛上限 1 → 5。'},
+{n:'水袋',en:'Waterskin',icon:'waterskin',m:[['鹿皮','deer',2],['绳子','rope',1]],note:'装水，可装脏水带回去烧。'}
+]},
+{name:'药剂',icon:'med',items:[
+{n:'药',en:'Herbal Medicine',icon:'med',m:[['芦荟','aloe',1],['万寿菊','marigold',1]],note:'回复 50 生命。'},
+{n:'药+',en:'Herbal Medicine +',icon:'med',m:[['芦荟','aloe',1],['万寿菊','marigold',1],['松果菊','coneflower',1]],note:'回复 100 生命。'},
+{n:'能量混合',en:'Energy Mix',icon:'med',m:[['菊苣','chicory',1],['松果菊','coneflower',1]],note:'回复 50 体力。'},
+{n:'能量混合+',en:'Energy Mix +',icon:'med',m:[['菊苣','chicory',1],['松果菊','coneflower',1],['芦荟','aloe',1]],note:'回复 100 体力。'}
+]},
+{name:'染料与杂项',icon:'repair',items:[
+{n:'蓝色染料',en:'Blue Paint',icon:'paint',m:[['蓝莓','blueberry',2],['树液','sap',1]],note:'给飞机斧、升级棍、升级石染色。'},
+{n:'橙色染料',en:'Orange Paint',icon:'paint',m:[['万寿菊','marigold',2],['树液','sap',1]],note:'同上，橙色。'},
+{n:'绳子',en:'Rope',icon:'rope',m:[['布','cloth',7]],note:'布永远不够，见行李箱就搜。'},
+{n:'修理工',en:'Repair Tool',icon:'repair',m:[['木棍','stick',2],['石头','rock',1],['布','cloth',2],['树液','sap',10]],note:'修建筑、陷阱；也能拆掉自己造的东西。'},
+{n:'手电筒',en:'Flashlight',icon:'flashlight',m:[['手电','flashlight',1],['电池','battery',1]],note:'给手电补充电量。'}
+]},
+{name:'武器强化（每次消耗一份材料）',icon:'sap',items:[
+{n:'伤害强化 · 牙齿',en:'Damage Upgrade',icon:'axe',m:[['任意武器','axe',1],['牙齿','tooth',1],['树液','sap',1]],note:'伤害↑ 速度↓；可叠加多次。'},
+{n:'伤害强化 · 酒',en:'Damage+ Upgrade',icon:'axe',m:[['任意武器','axe',1],['酒','booze',1],['树液','sap',1]],note:'伤害↑↑ 速度↓↓，爆发最高。'},
+{n:'速度强化',en:'Speed Upgrade',icon:'axe',m:[['任意武器','axe',1],['羽毛','feather',1],['树液','sap',1]],note:'速度↑ 伤害↓，适合刷小怪。'},
+{n:'火焰附加',en:'Fire Upgrade',icon:'axe',m:[['任意武器','axe',1],['布','cloth',1]],note:'缠布后用打火机点燃；烧完要重缠。'},
+{n:'淬毒',en:'Poison Upgrade',icon:'axe',m:[['任意武器','axe',1],['毒莓×4 / 毒菇×1','berries','']],note:'持续中毒；不叠加。'},
+{n:'手电改装',en:'Flashlight Upgrade',icon:'flashlight',m:[['弓 / 电锯 / 燧发枪','bow',1],['手电','flashlight',1],['电工胶带','tape',1]],note:'把光绑在武器上，洞穴神器。'}
+]}
+];
+const BUILD=[
+{name:'火',rows:[['基础火','树叶×7 · 木棍×2','fire'],['火坑','树叶×7 · 木棍×4 · 石头×7','fire'],['立式火','树叶×7 · 木棍×4 · 石头×3','fire'],['篝火','树叶×20 · 木棍×10 · 原木×5','fire']]},
+{name:'庇护所',rows:[['临时棚','树叶×26 · 木棍×14','shelter'],['狩猎棚','木棍×7 · 原木×7 · 石头×6','shelter'],['小木屋','原木×13','shelter'],['木屋','原木×82+','shelter']]},
+{name:'水与食物',rows:[['雨水收集器','木棍×4 · 龟壳×1','waterskin'],['花园','原木×2+','leaf'],['干燥架','木棍×5','bag'],['兔笼','木棍×6 · 绳子×2','rabbit']]},
+{name:'储物',rows:[['木棍架','木棍×6（大号×24）','bag'],['原木架','木棍×16（大号×24）','bag'],['石架','木棍×8（大号×20）','bag'],['武器架','木棍×10','axe'],['原木雪橇','木棍×21','log'],['炸药架','木棍×8 · 原木×1','bomb'],['小柜','原木×7','bag'],['大柜','原木×8','bag']]},
+{name:'陷阱',rows:[['落石陷阱','木棍×3 · 原木×3','trap'],['生日陷阱','木棍×20 · 石头×2 · 绳子×2 · 原木×4','trap'],['绳套陷阱','木棍×2 · 原木×5 · 绳子×1','trap'],['尖刺陷阱','木棍×20 · 原木×4 · 石头×2 · 绳子×2','trap'],['防御尖刺','原木×9','trap']]},
+{name:'防御与自定义',rows:[['基础墙','原木×4–5','shelter'],['带门墙','原木×9','shelter'],['带窗墙','原木×6 · 木棍×4','shelter'],['防御墙','原木 ×∞（按长度）','shelter'],['加固尖刺','木棍×∞ · 石头×∞','trap'],['地基/地板/墙/屋顶/楼梯','原木 ×∞（按格消耗）','log'],['石墙','石头 ×∞','rock']]}
+];
+const ico=(id,color)=>'<svg class="ico"'+(color?' style="color:'+color+'"':'')+' aria-hidden="true"><use href="#i-'+id+'"/></svg>';
+document.getElementById('matgrid').innerHTML=MATS.map(m=>'<article class="mat">'+ico(m.id,m.c)+'<h4>'+m.n+'<em>'+m.e+'</em><span class="cap">上限 '+m.cap+'</span></h4><p class="where">'+m.where+'</p><p class="use">'+m.use+'</p></article>').join('');
+document.getElementById('recs').innerHTML=RECS.map(g=>'<div class="rgroup"><h3>'+ico(g.icon)+g.name+'</h3>'+g.items.map(r=>'<div class="rec"><div class="out">'+ico(r.icon)+'<div>'+r.n+'<small>'+r.en+'</small></div></div><div class="eq">=</div><div class="ings">'+r.m.map(x=>'<span class="ing">'+ico(x[1])+x[0]+(x[2]===''?'':'×'+x[2])+'</span>').join('')+'</div>'+(r.note?'<p class="rnote">'+r.note+'</p>':'')+'</div>').join('')+'</div>').join('');
+document.getElementById('buildlist').innerHTML=BUILD.map(g=>'<div class="bgroup"><h3>'+g.name+'</h3>'+g.rows.map(r=>'<div class="brow">'+ico(r[2])+'<b>'+r[0]+'</b><span>'+r[1]+'</span></div>').join('')+'</div>').join('');
+const q=document.getElementById('q'),cnt=document.getElementById('qcount');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;document.querySelectorAll('.mat,.rec').forEach(el=>{const hit=!v||el.textContent.toLowerCase().includes(v);el.hidden=!hit;if(hit)n++;});cnt.textContent=v?(n+' 条结果'):'';});
+</script>
+</body>
+</html>
