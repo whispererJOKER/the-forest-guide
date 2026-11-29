@@ -91,6 +91,18 @@ tr:last-child td{border-bottom:0}
 td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 .foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.72rem;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
 .foot a{color:var(--amber);text-decoration:none}
+.mapbox{position:relative;margin:14px 0 10px;padding:8px;border:1px solid var(--line);border-radius:var(--r);background:#0a171d;overflow-x:auto}
+.map{display:block;width:100%;min-width:640px;height:auto;border-radius:4px}
+.map text{font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+.map .lbl{fill:#e9e4d5;font-size:10px;paint-order:stroke;stroke:#0a171d;stroke-width:3;stroke-linejoin:round}
+.map .lbl-sm{font-size:9px;opacity:.85}
+.map .cav{fill:#0b100c;font-size:9px;font-weight:700;text-anchor:middle}
+.map .dot{fill:#e0a83c;stroke:#0a171d;stroke-width:1.5}
+.map .dot-moss{fill:#7fa85f;stroke:#0a171d;stroke-width:1.5}
+.map .dot-ice{fill:#8fbccb;stroke:#0a171d;stroke-width:1.5}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.7rem;color:var(--muted);padding:8px 6px 2px;border-top:1px solid var(--line2);margin-top:8px}
+.maplegend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:0}
+.maplegend .line{display:inline-block;width:16px;height:0;border-top:2px dashed rgba(224,168,60,.75);vertical-align:3px;margin-right:5px}
 @media(max-width:640px){
  .rec{grid-template-columns:1fr}
  .eq{display:none}
@@ -171,7 +183,7 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 <header class="hero">
   <div class="eyebrow">The Forest · Survival Field Guide</div>
   <h1>森林 <span>生存手册</span></h1>
-  <p class="lede">一页看完：全部合成配方、35 种材料获取位置、建筑与陷阱消耗、刷材料路线。图标为手册风格绘制，可当开荒速查表。</p>
+  <p class="lede">一页看完：全部合成配方、35 种材料获取位置、建筑与陷阱消耗、岛屿地图与洞穴速查、刷材料路线。图标与地图均为手册风格绘制，可当开荒速查表。</p>
   <svg class="heroArt" viewBox="0 0 860 200" role="img" aria-label="夜晚森林、篝火与帐篷的插画">
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1611"/><stop offset="1" stop-color="#1a2b1d"/></linearGradient>
@@ -194,7 +206,7 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
   </svg>
   <div class="tags"><span class="tag"><b>35</b> 种材料</span><span class="tag"><b>46</b> 条配方</span><span class="tag"><b>40+</b> 建筑</span><span class="tag">v1.0+</span></div>
 </header>
-<nav class="toc"><a href="#start">开局</a><a href="#materials">材料</a><a href="#recipes">配方</a><a href="#build">建筑</a><a href="#route">路线</a><a href="#tips">战斗</a><a href="#gear">装备</a><a href="#rare">稀缺品</a></nav>
+<nav class="toc"><a href="#start">开局</a><a href="#materials">材料</a><a href="#recipes">配方</a><a href="#build">建筑</a><a href="#map">地图</a><a href="#route">路线</a><a href="#tips">战斗</a><a href="#gear">装备</a><a href="#rare">稀缺品</a></nav>
 <main>
 <section id="start">
 <h2><span class="n">01</span>开局第一课</h2>
@@ -244,8 +256,127 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 <div class="callout"><b>营地公式：</b>小木屋（存档）＋ 火坑（照明/烹饪/取暖）＋ 雨水收集器 ×2 ＋ 干燥架 ＋ 门口尖刺排。先求活，再扩建。</div>
 </section>
 
+<section id="map">
+<h2><span class="n">05</span>岛屿地图</h2>
+<p class="lede2">岛的形状固定，只有坠机点在 16 个海滩点位里随机。先拿到<b>地图与指南针</b>（洞穴 2），再按这张图排路线。下图为攻略示意图：方位与相对位置可参考，比例不精确。</p>
+<div class="mapbox">
+<svg class="map" viewBox="0 0 760 520" role="img" aria-label="森林岛示意图：北部雪山与实验室、中部天坑、沿海分布洞穴与营地">
+<defs>
+<linearGradient id="msea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a21"/><stop offset="1" stop-color="#0f2730"/></linearGradient>
+<radialGradient id="mpit"><stop offset="0" stop-color="#070a08"/><stop offset="1" stop-color="#283322"/></radialGradient>
+<linearGradient id="msnow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eee3"/><stop offset="1" stop-color="#c8d4c6"/></linearGradient>
+<pattern id="mwave" width="64" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 q16 -7 32 0 t32 0" fill="none" stroke="#1b3a44" stroke-width="1.2"/></pattern>
+<marker id="marrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e0a83c"/></marker>
+</defs>
+<rect width="760" height="520" fill="url(#msea)"/>
+<rect width="760" height="520" fill="url(#mwave)" opacity=".45"/>
+<path d="M168 66 C250 34 380 38 500 58 C600 74 668 112 690 176 C704 222 692 252 700 292 C710 344 664 392 600 416 C536 440 470 462 402 458 C344 454 320 474 268 458 C210 440 168 404 164 356 C138 336 126 306 142 284 C122 256 118 224 128 196 C138 150 132 96 168 66 Z" fill="#39462c" stroke="#b7a173" stroke-width="5"/>
+<path d="M168 66 C250 34 380 38 500 58 C560 68 608 86 638 112 L616 156 C566 132 520 172 470 158 C420 144 388 176 338 164 C288 152 240 172 200 156 L176 134 C158 108 158 84 168 66 Z" fill="url(#msnow)"/>
+<g stroke="#8a998a" stroke-width="1.2" fill="#a9b6a6">
+<path d="M318 152 L352 96 L386 152 Z"/><path d="M392 150 L432 82 L472 150 Z"/><path d="M462 152 L500 100 L538 152 Z"/>
+</g>
+<g fill="#eef2e8">
+<path d="M340 120 L352 96 L364 120 L352 128 Z"/><path d="M416 110 L432 82 L448 110 L432 120 Z"/><path d="M486 124 L500 100 L514 124 L500 132 Z"/>
+</g>
+<g color="#2f3b27" opacity=".95">
+<use href="#i-pine" x="186" y="206" width="18" height="30"/><use href="#i-pine" x="206" y="238" width="14" height="24"/><use href="#i-pine" x="238" y="268" width="20" height="34"/><use href="#i-pine" x="196" y="352" width="16" height="28"/><use href="#i-pine" x="248" y="392" width="18" height="30"/><use href="#i-pine" x="300" y="368" width="14" height="24"/><use href="#i-pine" x="352" y="330" width="18" height="30"/><use href="#i-pine" x="540" y="208" width="18" height="30"/><use href="#i-pine" x="576" y="244" width="14" height="24"/><use href="#i-pine" x="612" y="330" width="20" height="34"/><use href="#i-pine" x="560" y="360" width="16" height="28"/><use href="#i-pine" x="470" y="392" width="18" height="30"/><use href="#i-pine" x="420" y="424" width="14" height="24"/><use href="#i-pine" x="630" y="196" width="16" height="28"/><use href="#i-pine" x="478" y="286" width="16" height="28"/><use href="#i-pine" x="262" y="216" width="16" height="28"/>
+</g>
+<path d="M398 206 q46 -18 86 0 q26 12 14 32 q-28 24 -70 12 q-38 -12 -30 -44 Z" fill="#1d4a55" stroke="#2f6a76" stroke-width="1.4"/>
+<path d="M300 232 q24 -12 42 0 q14 10 2 22 q-22 14 -40 2 q-14 -12 -4 -24 Z" fill="#1d4a55" stroke="#2f6a76" stroke-width="1.2"/>
+<path d="M486 238 q40 24 56 52 q12 20 4 40" stroke="#1d4a55" stroke-width="7" fill="none" opacity=".85"/>
+<path d="M344 256 q-6 28 -2 44" stroke="#1d4a55" stroke-width="5" fill="none" opacity=".7"/>
+<circle cx="330" cy="296" r="46" fill="#2b3626"/>
+<circle cx="330" cy="296" r="38" fill="url(#mpit)" stroke="#6d7466" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M310 286 q20 -10 38 4 M306 308 q24 12 46 -2" stroke="#4a5544" stroke-width="1.4" fill="none" opacity=".85"/>
+<path d="M246 436 C330 452 470 458 596 424" stroke="#e0a83c" stroke-opacity=".5" stroke-width="1.8" fill="none" stroke-dasharray="5 7" marker-end="url(#marrow)"/>
+<path d="M330 296 C342 240 354 180 366 128" stroke="#e0a83c" stroke-opacity=".5" stroke-width="1.8" fill="none" stroke-dasharray="5 7" marker-end="url(#marrow)"/>
+<path d="M96 262 C130 300 170 326 206 334" stroke="#e0a83c" stroke-opacity=".45" stroke-width="1.8" fill="none" stroke-dasharray="5 7" marker-end="url(#marrow)"/>
+<g transform="translate(246,436)">
+<circle r="24" fill="none" stroke="#c4694a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M-14 5 L14 -7 L2 1 L12 9 L-3 6 Z" fill="#e9e4d5"/>
+</g>
+<text class="lbl" x="246" y="474" text-anchor="middle">坠机点 · 随机 16 处</text>
+<g transform="translate(84,250)">
+<path d="M-15 2 h30 l-5 8 h-20 Z" fill="#cfd8cf"/>
+<path d="M0 2 v-13 l11 9 Z" fill="#e9e4d5"/>
+</g>
+<text class="lbl" x="84" y="286" text-anchor="middle">游艇</text>
+<g transform="translate(648,350)">
+<rect x="-12" y="-4" width="24" height="9" rx="1" fill="#8f9a72"/>
+<rect x="-8" y="-12" width="16" height="8" rx="1" fill="#a9b389"/>
+<path d="M-12 5 h24" stroke="#5c6647" stroke-width="1.2"/>
+</g>
+<text class="lbl" x="648" y="378" text-anchor="middle">集装箱</text>
+<g transform="translate(218,336)"><use href="#i-skull" x="-10" y="-10" width="20" height="20"/></g>
+<text class="lbl" x="218" y="364" text-anchor="middle">野人村</text>
+<g transform="translate(512,352)"><use href="#i-skull" x="-9" y="-9" width="18" height="18"/></g>
+<g transform="translate(368,118)">
+<rect x="-9" y="-9" width="18" height="18" rx="2" fill="#8fbccb"/>
+<path d="M-9 0 h18 M0 -9 v18" stroke="#0a171d" stroke-width="2"/>
+</g>
+<text class="lbl" x="368" y="96" text-anchor="middle">实验室入口</text>
+<text class="lbl" x="500" y="72" text-anchor="middle">雪山</text>
+<text class="lbl" x="444" y="194" text-anchor="middle">鹅湖</text>
+<g transform="translate(150,186)">
+<path d="M-11 6 L0 -6 L11 6 Z" fill="#7fa85f"/>
+<path d="M-4 6 v-6 h8 v6" fill="#0a171d"/>
+</g>
+<text class="lbl lbl-sm" x="150" y="164" text-anchor="middle">电影剧组营地</text>
+<text class="lbl lbl-sm" x="44" y="432" opacity=".55">海</text>
+<g><circle class="dot" cx="398" cy="402" r="9"/><text class="cav" x="398" y="405">1</text></g>
+<text class="lbl lbl-sm" x="414" y="406">武士刀</text>
+<g><circle class="dot" cx="352" cy="434" r="9"/><text class="cav" x="352" y="437">2</text></g>
+<text class="lbl lbl-sm" x="368" y="438">现代斧</text>
+<g><circle class="dot" cx="176" cy="320" r="9"/><text class="cav" x="176" y="323">3</text></g>
+<g><circle class="dot" cx="300" cy="444" r="8"/><text class="cav" x="300" y="447">4</text></g>
+<g><circle class="dot" cx="548" cy="400" r="9"/><text class="cav" x="548" y="403">5</text></g>
+<g><circle class="dot" cx="620" cy="288" r="9"/><text class="cav" x="620" y="291">6</text></g>
+<g><circle class="dot" cx="474" cy="176" r="9"/><text class="cav" x="474" y="179">7</text></g>
+<text class="lbl lbl-sm" x="490" y="180">现代弓</text>
+<g><circle class="dot" cx="330" cy="296" r="9"/><text class="cav" x="330" y="299">8</text></g>
+<g><circle class="dot" cx="400" cy="262" r="8"/><text class="cav" x="400" y="265">9</text></g>
+<g><circle class="dot" cx="446" cy="276" r="8"/><text class="cav" x="446" y="279">10</text></g>
+<g><circle class="dot" cx="586" cy="344" r="8"/><text class="cav" x="586" y="347">HC</text></g>
+<text class="lbl" x="330" y="352" text-anchor="middle">天坑</text>
+<g transform="translate(700,56)">
+<circle r="19" fill="none" stroke="#3a4a3a" stroke-width="1.2"/>
+<path d="M0 -13 L6 6 L0 2 L-6 6 Z" fill="#e0a83c"/>
+<text class="lbl" x="0" y="-24" text-anchor="middle">N</text>
+</g>
+<text class="lbl lbl-sm" x="14" y="508">示意图 · 非精确比例 · 洞口位置以游戏内地图为准</text>
+</svg>
+<div class="maplegend">
+<span><i style="background:#e0a83c"></i>洞穴入口（数字=编号）</span>
+<span><i style="background:#7fa85f"></i>野人村 / 营地</span>
+<span><i style="background:#8fbccb"></i>实验室 / 剧情点</span>
+<span><span class="line"></span>推荐路线</span>
+<span><i style="background:#b7a173"></i>沙滩海岸</span>
+<span>手机可左右滑动查看</span>
+</div>
+</div>
+<div class="callout"><b>先拿地图：</b>地图和指南针都在洞穴 2（悬挂洞）入口附近，进去走几步就能捡；按 M 打开游戏内地图。没有地图时，这张示意图也能应急——记住“雪山在北、天坑在中、海滩绕一圈”。</div>
+<h3>洞穴速查表</h3>
+<div class="tw"><table>
+<thead><tr><th>洞穴</th><th>入口</th><th>值得拿的东西</th></tr></thead>
+<tbody>
+<tr><td><b>1 死亡洞</b> Dead Cave</td><td>绳降</td><td>武士刀、手电、录音带 5、玩具躯干</td></tr>
+<tr><td><b>2 悬挂洞</b> Hanging Cave</td><td>走进去</td><td>现代斧、指南针、地图、玩具头</td></tr>
+<tr><td><b>3 湿洞</b> Wet Cave</td><td>潜水 / 攀爬</td><td>电锯、相片 1、玩具左臂</td></tr>
+<tr><td><b>4 婴儿洞</b> Baby Cave</td><td>爬下</td><td>录音带 2</td></tr>
+<tr><td><b>5 潜水洞</b> Submerged Cave</td><td>潜水</td><td>潜水器（南口）、手电、玩具左腿；鹅湖口有生锈斧</td></tr>
+<tr><td><b>6 律师洞</b> Lawyer Cave</td><td>走进去</td><td>摄像机、录像带 1/2、钥匙卡</td></tr>
+<tr><td><b>7 裂谷 / 天坑洞</b> Chasm</td><td>绳降</td><td>现代弓、网球拍、手电、计步器、玩具右臂/右腿</td></tr>
+<tr><td><b>8 天坑洞</b> Sinkhole</td><td>跳下 / 绳降</td><td>砍刀；坑底还有一道钥匙门</td></tr>
+<tr><td><b>9 岩架洞</b> Ledge Cave</td><td>攀爬</td><td>攀爬斧、相片 3、录像带 2</td></tr>
+<tr><td><b>10 瀑布洞</b> Waterfall Cave</td><td>走进去</td><td>没有关键物品，练胆用</td></tr>
+<tr><td><b>HC 地狱洞</b> Hell Cave</td><td>潜水</td><td>录像带 5</td></tr>
+<tr><td><b>水下 · 沉船洞</b></td><td>潜水（需潜水器）</td><td>十字弓</td></tr>
+</tbody></table></div>
+<div class="callout"><b>刷洞技巧：</b>从任意洞口进出一次，洞内行李箱与散落物就会刷新。想刷胶带、布、手表，记住离营地最近的那个洞口反复进出；洞里的野人不会刷新，清过一次就安全了。</div>
+</section>
+
 <section id="route">
-<h2><span class="n">05</span>材料获取路线</h2>
+<h2><span class="n">06</span>材料获取路线</h2>
 <p class="lede2">按“先近后远、先安全后危险”的顺序跑，一天一条线，别贪。</p>
 <div class="routes">
  <div class="route"><div class="num">ROUTE A</div><h4>海滩线 · 第 1 天</h4><ol>
@@ -278,7 +409,7 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 </section>
 
 <section id="tips">
-<h2><span class="n">06</span>战斗与生存要点</h2>
+<h2><span class="n">07</span>战斗与生存要点</h2>
 <div class="cols">
  <div class="card"><h4>战斗</h4><ul>
   <li><b>先射腿</b>再近战，野人倒地可以直接处决。</li>
@@ -298,7 +429,7 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 </section>
 
 <section id="gear">
-<h2><span class="n">07</span>捡到就赚：非合成装备</h2>
+<h2><span class="n">08</span>捡到就赚：非合成装备</h2>
 <p class="lede2">这些不能做，只能找。位置以 v1.0 为准，难度和版本会略有变化。</p>
 <div class="tw"><table>
 <thead><tr><th>物品</th><th>位置</th><th>备注</th></tr></thead>
@@ -319,7 +450,7 @@ td b{color:var(--amber2);font-weight:600;white-space:nowrap}
 </section>
 
 <section id="rare">
-<h2><span class="n">08</span>稀缺材料用在哪</h2>
+<h2><span class="n">09</span>稀缺材料用在哪</h2>
 <div class="tw"><table>
 <thead><tr><th>材料</th><th>主要用途</th><th>建议</th></tr></thead>
 <tbody>
